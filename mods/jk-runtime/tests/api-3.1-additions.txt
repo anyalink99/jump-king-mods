@@ -1,0 +1,23 @@
+# Additive public ABI introduced in JK Runtime API 3.1 (MapFiles / MapConfigSource)
+base JKRuntime.World.MapConfigSource System.Object
+base JKRuntime.World.MapFiles System.Object
+field JKRuntime.World.MapFiles.ContainerTag Public, Static, Literal, HasDefault System.String
+method JKRuntime.World.MapConfigSource.LoadElement PrivateScope, Public, HideBySig System.Xml.Linq.XElement(System.Int32)
+method JKRuntime.World.MapConfigSource.OpenReader PrivateScope, Public, HideBySig System.IO.TextReader()
+method JKRuntime.World.MapConfigSource.OpenText PrivateScope, Public, HideBySig System.String()
+method JKRuntime.World.MapConfigSource.get_DirectoryPath PrivateScope, Public, HideBySig, SpecialName System.String()
+method JKRuntime.World.MapConfigSource.get_Embedded PrivateScope, Public, HideBySig, SpecialName System.Boolean()
+method JKRuntime.World.MapConfigSource.get_FilePath PrivateScope, Public, HideBySig, SpecialName System.String()
+method JKRuntime.World.MapConfigSource.get_RelativePath PrivateScope, Public, HideBySig, SpecialName System.String()
+method JKRuntime.World.MapConfigSource.get_RootTag PrivateScope, Public, HideBySig, SpecialName System.String()
+method JKRuntime.World.MapConfigSource.get_SourceFileRelativePath PrivateScope, Public, HideBySig, SpecialName System.String()
+method JKRuntime.World.MapFiles.Describe PrivateScope, Public, Static, HideBySig System.String[](System.String)
+method JKRuntime.World.MapFiles.FindAll PrivateScope, Public, Static, HideBySig JKRuntime.World.MapConfigSource[](System.String,System.String)
+method JKRuntime.World.MapFiles.FindSingle PrivateScope, Public, Static, HideBySig JKRuntime.World.MapConfigSource(System.String,System.String,System.String)
+method JKRuntime.World.MapFiles.GetErrors PrivateScope, Public, Static, HideBySig System.String[](System.String)
+method JKRuntime.World.MapFiles.Invalidate PrivateScope, Public, Static, HideBySig System.Void(System.String)
+method JKRuntime.World.MapFiles.List PrivateScope, Public, Static, HideBySig JKRuntime.World.MapConfigSource[](System.String)
+method JKRuntime.World.MapFiles.ListFiles PrivateScope, Public, Static, HideBySig System.String[](System.String)
+method JKRuntime.World.MapFiles.ResolveRelative PrivateScope, Public, Static, HideBySig System.String(System.String,System.String,System.String,System.Boolean)
+type JKRuntime.World.MapConfigSource AutoLayout, AnsiClass, Class, Sealed
+type JKRuntime.World.MapFiles AutoLayout, AnsiClass, Class, Abstract, Sealed

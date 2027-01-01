@@ -1,0 +1,35 @@
+<MappingFragment version="1">
+  <Presets>
+    <Light id="bulb" color="#fff4b2" intensity=".32" radius="48" pulse=".015" period="4" occluders="actor:player" />
+    <Light id="alarm" extends="bulb" color="#ff4025" radius="110" intensity=".7" pulse=".32" period="1.25" />
+    <Light id="candle" extends="bulb" radius="30" color="#ffac46" flicker=".28" flickerRate="12" />
+    <Light id="ceiling" direction="90" sourceWidth="32" cone="38" radius="122" color="#fffce1" intensity=".64" occluders="actor:player" shadowSoftness=".25" edgeSoftness="0" />
+    <Light id="moon" color="#a5ceff" radius="160" style="smooth" intensity=".28" />
+    <Light id="beacon" color="#cdeeff" radius="144" cone="26" spin="42" softness=".2" />
+    <Light id="lantern" extends="bulb" follow="actor:player.hand" occluders="" style="classic" radius="70" />
+    <Mirror id="silver" offset="5,-6" opacity=".62" color="#cbe8ee" />
+    <Water id="garden" ripple="1.45" perspective=".045" depthFade=".62" projection="0,.41" />
+    <Puddle id="stone" color="#abbcce" opacity=".35" ripple=".3" />
+    <Flashlight id="torch" amount=".95" playerAmount=".95" radius="146" cone="52" softness=".25" />
+    <Sound id="radio" spatial="stereo" playing="true" loop="true" radius="190" innerRadius="22" panStrength=".6" fadeIn=".3" fadeOut=".45" />
+    <Sound id="shore" extends="radio" spatial="ambient" bus="Ambience" radius="290" />
+    <Sound id="footstep" follow="actor:player.feet" spatial="distance" polyphony="4" pitchVariation=".08" volumeVariation=".16" />
+    <Sensor id="zone" size="96,80" phase="scene" hysteresis="3" initial="fire" />
+    <Text id="caption" layer="foreground" width="360" align="center" />
+    <Prop id="door" startOn="screenEnter" onExit="reset" playback="once" layer="midground" />
+    <Wall id="secret" mode="permanentReveal" fadeOut=".65" />
+    <View id="shake" shake="2" shakeRate="18" zoom="1.02" />
+    <View id="lightning" flash=".5" flashColor="#e0eaff" bloom=".32" threshold=".74" />
+    <Emitter id="fog" shape="box" area="480,100" velocity="9,-1" spread="3,1" lifetime="12" rate="3" size="2" />
+    <View id="cinema" letterbox="22" zoom="1.1" />
+    <View id="underwater" distortion="1.6" tint="#77cfea" tintAmount=".34" />
+    <Emitter id="dust" shape="box" area="460,210" velocity="2,-3" spread="3,3" lifetime="7" rate="6" />
+    <Emitter id="fireflies" extends="dust" area="250,90" velocity="0,-6" spread="12,6" rate="3" />
+    <Emitter id="ash" extends="dust" velocity="12,-14" spread="6,8" rate="14" />
+    <Emitter id="rain" shape="line" area="480,0" velocity="-20,220" lifetime="1.8" rate="94" />
+    <Emitter id="snow" extends="rain" velocity="8,36" lifetime="11" rate="16" spread="8,4" />
+    <Emitter id="steam" shape="line" area="16,0" velocity="2,-30" spread="6,4" lifetime="2" rate="16" />
+    <Emitter id="trail" follow="actor:player.feet" lifetime=".45" rate="26" velocity="0,-6" />
+    <Emitter id="spray" rate="0" lifetime=".55" velocity="0,-42" spread="38,18" acceleration="0,170" />
+  </Presets>
+</MappingFragment>

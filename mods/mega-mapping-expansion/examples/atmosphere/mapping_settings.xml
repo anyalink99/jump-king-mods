@@ -1,0 +1,44 @@
+<MappingSettings version="1">
+  <Include src="presets.xml" />
+  <Screens numbers="1-2">
+    <Light preset="bulb" id="left" position="84,164" />
+    <Light preset="bulb" id="center" position="240,164" />
+    <Light preset="bulb" id="right" position="395,164" />
+  </Screens>
+  <Screen number="1">
+    <Sensor id="switch" preset="zone" position="240,300" />
+    <View id="lens" />
+    <Light id="signal" preset="alarm" intensity="0" pulse="0" position="240,275" />
+  </Screen>
+  <Rules>
+    <Rule id="on" event="switch.enter"><Action op="tween" target="signal/intensity" value=".8" duration=".3" /></Rule>
+    <Rule id="off" event="switch.exit"><Action op="fadeOut" target="signal" duration=".5" /></Rule>
+  </Rules>
+  <Timeline id="arrival" event="screen.enter" screen="1" retrigger="restart">
+    <Action op="tween" target="lens/letterbox" value="20" duration=".45" easing="smooth" />
+    <Wait seconds="1.5" />
+    <Action op="tween" target="lens/letterbox" value="0" duration=".45" easing="smooth" />
+  </Timeline>
+  <Screen number="3"><Water preset="garden" rect="0,240,480,120" /></Screen>
+  <Screen number="4"><Light preset="lantern" /></Screen>
+  <Screen number="5"><Light preset="beacon" position="240,180" /></Screen>
+  <Screen number="6"><Puddle preset="stone" rect="198,292,84,12" /></Screen>
+  <Screen number="7"><View preset="underwater" /></Screen>
+  <Screen number="8"><Flashlight preset="torch" /></Screen>
+  <Screen number="9">
+    <Light preset="moon" position="240,110" />
+    <View id="storm" preset="lightning" />
+  </Screen>
+  <Timeline id="strike" event="screen.enter" screen="9" retrigger="restart">
+    <Action op="release" target="storm/flash" />
+    <Wait seconds=".04" />
+    <Action op="tween" target="storm/flash" value="0" duration=".32" />
+  </Timeline>
+  <Screen number="10"><Light preset="candle" position="154,232" /></Screen>
+  <Screen number="11"><View preset="cinema" /></Screen>
+  <Screen number="12">
+    <Mirror id="glass" preset="silver" rect="166,175,95,31" />
+    <Light id="west" preset="ceiling" position="179,105" />
+    <Light id="east" preset="ceiling" position="318,105" />
+  </Screen>
+</MappingSettings>
